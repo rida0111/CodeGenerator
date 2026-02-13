@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../Genarate-Data-Layer/Genarate Data Layer.csproj" />
+  <Project Path="../Generate-Busniess-Layer/Generate Busniess Layer.csproj" />
+  <Project Path="../Generate-Stored-Procedure/Generate Stored Procedure.csproj" />
+  <Project Path="../Global/Global.csproj" />
+  <Project Path="Main.csproj" />
+</Solution>

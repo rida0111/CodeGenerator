@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\bin\Debug\net8.0\Generate Stored Procedure.deps.json
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\bin\Debug\net8.0\Generate Stored Procedure.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\bin\Debug\net8.0\Generate Stored Procedure.pdb
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\bin\Debug\net8.0\Global.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\bin\Debug\net8.0\Global.pdb
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\obj\Debug\net8.0\Generate Stored Procedure.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\obj\Debug\net8.0\Generate Stored Procedure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\obj\Debug\net8.0\Generate Stored Procedure.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\obj\Debug\net8.0\Generate Stored Procedure.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\obj\Debug\net8.0\Generate Stored Procedure.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\obj\Debug\net8.0\Generate.A3E0F8C9.Up2Date
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\obj\Debug\net8.0\Generate Stored Procedure.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\obj\Debug\net8.0\refint\Generate Stored Procedure.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\obj\Debug\net8.0\Generate Stored Procedure.pdb
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Stored-Procedure\obj\Debug\net8.0\ref\Generate Stored Procedure.dll

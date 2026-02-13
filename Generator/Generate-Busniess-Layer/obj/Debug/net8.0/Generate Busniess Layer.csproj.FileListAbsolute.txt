@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\bin\Debug\net8.0\Generate Busniess Layer.deps.json
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\bin\Debug\net8.0\Generate Busniess Layer.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\bin\Debug\net8.0\Generate Busniess Layer.pdb
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\bin\Debug\net8.0\Global.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\bin\Debug\net8.0\Global.pdb
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\obj\Debug\net8.0\Generate Busniess Layer.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\obj\Debug\net8.0\Generate Busniess Layer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\obj\Debug\net8.0\Generate Busniess Layer.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\obj\Debug\net8.0\Generate Busniess Layer.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\obj\Debug\net8.0\Generate Busniess Layer.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\obj\Debug\net8.0\Generate.D5E8DA87.Up2Date
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\obj\Debug\net8.0\Generate Busniess Layer.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\obj\Debug\net8.0\refint\Generate Busniess Layer.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\obj\Debug\net8.0\Generate Busniess Layer.pdb
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Generate-Busniess-Layer\obj\Debug\net8.0\ref\Generate Busniess Layer.dll

@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\bin\Debug\net8.0\Genarate Data Layer.deps.json
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\bin\Debug\net8.0\Genarate Data Layer.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\bin\Debug\net8.0\Genarate Data Layer.pdb
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\bin\Debug\net8.0\Global.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\bin\Debug\net8.0\Global.pdb
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\obj\Debug\net8.0\Genarate Data Layer.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\obj\Debug\net8.0\Genarate Data Layer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\obj\Debug\net8.0\Genarate Data Layer.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\obj\Debug\net8.0\Genarate Data Layer.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\obj\Debug\net8.0\Genarate Data Layer.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\obj\Debug\net8.0\Genarate.9C5B92EF.Up2Date
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\obj\Debug\net8.0\Genarate Data Layer.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\obj\Debug\net8.0\refint\Genarate Data Layer.dll
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\obj\Debug\net8.0\Genarate Data Layer.pdb
+C:\Users\Admin\OneDrive\Documents\Bureau\MiniCodeGenerator\Genarate-Data-Layer\obj\Debug\net8.0\ref\Genarate Data Layer.dll
